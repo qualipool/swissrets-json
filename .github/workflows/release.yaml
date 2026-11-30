@@ -33,7 +33,7 @@ jobs:
             token: ${{ steps.releaser-app-token.outputs.token }}
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
         with:
-          version: 12.22.0
+          version: 12.23.0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version-file: '.node-version'
